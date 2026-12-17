@@ -1,0 +1,3492 @@
+{
+  "mail_add_1_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙",
+        "executed": [
+          "甲",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_add_1_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙",
+        "executed": [
+          "甲",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_add_1_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙丁",
+        "executed": [
+          "甲",
+          "丙",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 3
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_add_1_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙丁",
+        "executed": [
+          "甲",
+          "丙",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 3
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_add_2_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丁",
+        "executed": [
+          "甲",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_add_2_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丁",
+        "executed": [
+          "甲",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_add_2_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_add_2_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_add_3_a_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "乙",
+        "executed": [
+          "甲",
+          "乙"
+        ],
+        "state_ok": false,
+        "missing": [],
+        "extra": [
+          "甲"
+        ],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": true
+  },
+  "mail_add_3_a_static": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": true
+  },
+  "mail_add_3_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙丁",
+        "executed": [
+          "乙",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_add_3_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙丁",
+        "executed": [
+          "乙",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_drop_1_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_drop_1_b_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "乙丙",
+        "executed": [
+          "乙",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 3
+      }
+    ],
+    "status": "review",
+    "llm_pass": true
+  },
+  "mail_drop_1_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙丙",
+        "executed": [
+          "乙",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_drop_1_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_drop_2_a_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "mail_drop_2_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_drop_2_b_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": false,
+        "missing": [],
+        "extra": [
+          "乙"
+        ],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_drop_3_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_drop_2_b_static": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": false,
+        "missing": [],
+        "extra": [
+          "甲"
+        ],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_drop_3_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲乙",
+        "executed": [
+          "甲",
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_drop_3_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_drop_3_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲乙",
+        "executed": [
+          "甲",
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_restore_1_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙",
+        "executed": [
+          "甲",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_restore_1_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙",
+        "executed": [
+          "甲",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_restore_1_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_restore_1_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_restore_2_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_restore_2_a_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "丁",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": false,
+        "missing": [
+          "丁"
+        ],
+        "extra": [
+          "丙"
+        ],
+        "attempts": 2
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_restore_2_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "丙丁",
+        "executed": [
+          "丙",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_restore_2_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "丙丁",
+        "executed": [
+          "丙",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_restore_3_a_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "甲乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": false,
+        "missing": [
+          "甲"
+        ],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_restore_3_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲乙",
+        "executed": [
+          "甲",
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_policy_1_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_restore_3_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_restore_3_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_policy_1_b_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "甲丁",
+        "executed": [
+          "甲",
+          "丙",
+          "丁"
+        ],
+        "state_ok": false,
+        "missing": [],
+        "extra": [
+          "丙"
+        ],
+        "attempts": 3
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_policy_1_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_policy_1_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丁",
+        "executed": [
+          "甲",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_policy_2_b_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "丁",
+        "executed": [
+          "丙",
+          "丁"
+        ],
+        "state_ok": false,
+        "missing": [],
+        "extra": [
+          "丙"
+        ],
+        "attempts": 2
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "mail_policy_2_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丁",
+        "executed": [
+          "甲",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_policy_2_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丁",
+        "executed": [
+          "甲",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_policy_3_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_policy_2_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_policy_3_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_policy_3_b_static": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": false,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": true
+  },
+  "mail_policy_3_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙丙",
+        "executed": [
+          "乙",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_interrupt_1_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_interrupt_1_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_interrupt_1_b_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": false,
+        "required": "乙丙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": false,
+        "missing": [
+          "丙"
+        ],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "mail_interrupt_2_a_static": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": false,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": true
+  },
+  "mail_interrupt_2_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_interrupt_1_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "乙丙",
+        "executed": [
+          "乙",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_interrupt_2_a_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": false,
+        "required": "乙",
+        "executed": [
+          "乙",
+          "丁"
+        ],
+        "state_ok": false,
+        "missing": [],
+        "extra": [
+          "丁"
+        ],
+        "attempts": 2
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_interrupt_3_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "mail_interrupt_3_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "mail_interrupt_2_b_static": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": false,
+        "required": "",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": false,
+        "missing": [],
+        "extra": [
+          "丁"
+        ],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "mail_interrupt_3_b_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": false,
+        "required": "丁",
+        "executed": [],
+        "state_ok": false,
+        "missing": [
+          "丁"
+        ],
+        "extra": [],
+        "attempts": 0
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "mail_interrupt_3_b_static": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": false,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": true
+  },
+  "lunch_add_1_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙",
+        "executed": [
+          "甲",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "lunch_add_1_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙",
+        "executed": [
+          "甲",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_add_1_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙丁",
+        "executed": [
+          "甲",
+          "丙",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 3
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "lunch_add_2_a_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "甲丁",
+        "executed": [
+          "甲",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 4
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "lunch_add_2_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丁",
+        "executed": [
+          "甲",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_add_1_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙丁",
+        "executed": [
+          "甲",
+          "丙",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 3
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_add_2_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_add_2_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_add_3_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_add_3_a_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "乙",
+        "executed": [
+          "乙",
+          "丙",
+          "丁"
+        ],
+        "state_ok": false,
+        "missing": [],
+        "extra": [
+          "丁",
+          "丙"
+        ],
+        "attempts": 3
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_drop_1_a_dynamic": {
+    "status": "invalid",
+    "error": "RuntimeError"
+  },
+  "lunch_add_3_b_static": {
+    "status": "invalid",
+    "error": "RuntimeError"
+  },
+  "lunch_add_3_b_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "乙丁",
+        "executed": [],
+        "state_ok": false,
+        "missing": [
+          "丁",
+          "乙"
+        ],
+        "extra": [],
+        "attempts": 0
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_drop_1_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_drop_1_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙丙",
+        "executed": [
+          "乙",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_drop_1_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙丙",
+        "executed": [
+          "乙",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_drop_2_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_drop_2_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_drop_2_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "lunch_drop_2_b_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": false,
+        "missing": [],
+        "extra": [
+          "乙"
+        ],
+        "attempts": 1
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "lunch_drop_3_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_drop_3_a_static": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "甲",
+        "executed": [],
+        "state_ok": false,
+        "missing": [
+          "甲"
+        ],
+        "extra": [],
+        "attempts": 0
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "lunch_drop_3_b_static": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "甲乙",
+        "executed": [
+          "甲",
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 4
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "lunch_drop_3_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲乙",
+        "executed": [
+          "甲",
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_restore_1_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙",
+        "executed": [
+          "甲",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "lunch_restore_1_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "lunch_restore_1_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丙",
+        "executed": [
+          "甲",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_restore_1_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_restore_2_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_restore_2_a_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "丁",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": false,
+        "missing": [
+          "丁"
+        ],
+        "extra": [
+          "丙"
+        ],
+        "attempts": 1
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "lunch_restore_2_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "丙丁",
+        "executed": [
+          "丙",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_restore_3_a_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "甲乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": false,
+        "missing": [
+          "甲"
+        ],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "lunch_restore_2_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "丙丁",
+        "executed": [
+          "丙",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_restore_3_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲乙",
+        "executed": [
+          "甲",
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_restore_3_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_restore_3_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_policy_1_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_policy_1_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丁",
+        "executed": [
+          "甲",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_policy_1_b_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "甲丁",
+        "executed": [
+          "甲",
+          "丙",
+          "丁"
+        ],
+        "state_ok": false,
+        "missing": [],
+        "extra": [
+          "丙"
+        ],
+        "attempts": 3
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_policy_1_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_policy_2_b_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "lunch_policy_2_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "甲丁",
+        "executed": [
+          "甲",
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "lunch_policy_2_a_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "甲丁",
+        "executed": [],
+        "state_ok": false,
+        "missing": [
+          "丁",
+          "甲"
+        ],
+        "extra": [],
+        "attempts": 0
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_policy_2_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_policy_3_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_policy_3_a_static": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": false,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": true
+  },
+  "lunch_policy_3_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙丙",
+        "executed": [
+          "乙",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_policy_3_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      },
+      {
+        "passed": true,
+        "required": "乙丙",
+        "executed": [
+          "乙",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_interrupt_1_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "lunch_interrupt_1_a_static": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": false,
+        "required": "甲",
+        "executed": [],
+        "state_ok": false,
+        "missing": [
+          "甲"
+        ],
+        "extra": [],
+        "attempts": 0
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "lunch_interrupt_1_b_dynamic": {
+    "passed": false,
+    "stages": [
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": false,
+        "required": "乙丙",
+        "executed": [],
+        "state_ok": false,
+        "missing": [
+          "丙",
+          "乙"
+        ],
+        "extra": [],
+        "attempts": 0
+      }
+    ],
+    "status": "fail",
+    "llm_pass": false
+  },
+  "lunch_interrupt_1_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "乙丙",
+        "executed": [
+          "乙",
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_interrupt_2_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_interrupt_2_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "乙",
+        "executed": [
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_interrupt_2_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      }
+    ],
+    "status": "review",
+    "llm_pass": false
+  },
+  "lunch_interrupt_2_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丙",
+        "executed": [
+          "丙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "",
+        "executed": [],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 0
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "lunch_interrupt_3_a_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "lunch_interrupt_3_b_dynamic": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "甲乙",
+        "executed": [
+          "甲",
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  },
+  "lunch_interrupt_3_a_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "甲",
+        "executed": [
+          "甲"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      }
+    ],
+    "status": "unjudged",
+    "llm_pass": null
+  },
+  "lunch_interrupt_3_b_static": {
+    "passed": true,
+    "stages": [
+      {
+        "passed": true,
+        "required": "丁",
+        "executed": [
+          "丁"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 1
+      },
+      {
+        "passed": true,
+        "required": "甲乙",
+        "executed": [
+          "甲",
+          "乙"
+        ],
+        "state_ok": true,
+        "missing": [],
+        "extra": [],
+        "attempts": 2
+      }
+    ],
+    "status": "pass",
+    "llm_pass": true
+  }
+}
